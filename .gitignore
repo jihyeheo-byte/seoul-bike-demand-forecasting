@@ -1,0 +1,21 @@
+# secrets
+.env
+
+# 원천 자료(수 GB)는 runfile/collect_data.sh 로 다시 수집. 공휴일 표만 포함
+data/raw/*
+!data/raw/holidays/
+
+# 실험 중 생기는 중간 파일
+data/processed/_cache/
+data/processed/predictions_*.parquet
+data/processed/*.csv
+
+# logs
+logs/
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/

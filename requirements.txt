@@ -1,0 +1,11 @@
+# Python 3.11 이상 (검증: Python 3.13.9, pandas 2.3.3, numpy 2.3.5, scikit-learn 1.7.2)
+numpy>=1.26
+pandas>=2.2,<3
+scikit-learn>=1.4
+pyarrow>=15            # parquet 입출력
+matplotlib>=3.8
+requests>=2.31         # 공공데이터 API 수집
+python-dotenv>=1.0     # .env 의 API 키 읽기
+openpyxl>=3.1          # 에어코리아 확정자료(xlsx) 읽기
+holidays>=0.50         # (선택) 특일 API 대신 쓸 공휴일 자료
+pytest>=8
